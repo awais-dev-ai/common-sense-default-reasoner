@@ -1,0 +1,197 @@
+taxonomy:
+  Bird: Animal
+  Songbird: Bird
+  Raptor: Bird
+  Waterfowl: Bird
+  FlightlessBird: Bird
+  Robin: Songbird
+  Sparrow: Songbird
+  Nightingale: Songbird
+  Eagle: Raptor
+  Hawk: Raptor
+  Owl: Raptor
+  Duck: Waterfowl
+  Swan: Waterfowl
+  Goose: Waterfowl
+  Penguin: FlightlessBird
+  EmperorPenguin: Penguin
+  Ostrich: FlightlessBird
+  Emu: FlightlessBird
+  Kiwi: FlightlessBird
+
+rules:
+  # General Bird Commonsense Defaults (R01-R05)
+  - id: R01
+    subject: Bird
+    property: flies
+    value: true
+    kind: default
+    priority: 1
+    description: "Birds typically fly."
+  - id: R02
+    subject: Bird
+    property: has_feathers
+    value: true
+    kind: default
+    priority: 1
+    description: "Birds typically have feathers."
+  - id: R03
+    subject: Bird
+    property: lays_eggs
+    value: true
+    kind: default
+    priority: 1
+    description: "Birds typically lay eggs."
+  - id: R04
+    subject: Bird
+    property: has_beak
+    value: true
+    kind: default
+    priority: 1
+    description: "Birds typically have a beak."
+  - id: R05
+    subject: Bird
+    property: warm_blooded
+    value: true
+    kind: default
+    priority: 1
+    description: "Birds are warm-blooded."
+
+  # Subcategory Commonsense Defaults (R06-R12)
+  - id: R06
+    subject: Raptor
+    property: carnivorous
+    value: true
+    kind: default
+    priority: 2
+    description: "Raptors are typically carnivorous."
+  - id: R07
+    subject: Raptor
+    property: sharp_talons
+    value: true
+    kind: default
+    priority: 2
+    description: "Raptors typically have sharp talons."
+  - id: R08
+    subject: Waterfowl
+    property: swims
+    value: true
+    kind: default
+    priority: 2
+    description: "Waterfowl typically swim."
+  - id: R09
+    subject: Waterfowl
+    property: webbed_feet
+    value: true
+    kind: default
+    priority: 2
+    description: "Waterfowl typically have webbed feet."
+  - id: R10
+    subject: Songbird
+    property: small_body
+    value: true
+    kind: default
+    priority: 2
+    description: "Songbirds typically have a small body."
+  - id: R11
+    subject: Songbird
+    property: sings
+    value: true
+    kind: default
+    priority: 2
+    description: "Songbirds typically sing."
+  - id: R12
+    subject: Owl
+    property: nocturnal
+    value: true
+    kind: default
+    priority: 3
+    description: "Owls are typically nocturnal."
+
+  # Taxonomic Exceptions and Subcategory Defaults (E01-E08)
+  - id: E01
+    subject: FlightlessBird
+    property: flies
+    value: false
+    kind: exception
+    priority: 2
+    description: "Flightless birds do not fly (overrides R01)."
+  - id: E02
+    subject: Penguin
+    property: flies
+    value: false
+    kind: exception
+    priority: 3
+    description: "Penguins cannot fly (overrides R01)."
+  - id: E03
+    subject: Penguin
+    property: swims_expertly
+    value: true
+    kind: default
+    priority: 3
+    description: "Penguins are expert swimmers."
+  - id: E04
+    subject: Ostrich
+    property: flies
+    value: false
+    kind: exception
+    priority: 3
+    description: "Ostriches cannot fly (overrides R01)."
+  - id: E05
+    subject: Ostrich
+    property: fast_runner
+    value: true
+    kind: default
+    priority: 3
+    description: "Ostriches are fast runners."
+  - id: E06
+    subject: Emu
+    property: flies
+    value: false
+    kind: exception
+    priority: 3
+    description: "Emus cannot fly (overrides R01)."
+  - id: E07
+    subject: Kiwi
+    property: flies
+    value: false
+    kind: exception
+    priority: 3
+    description: "Kiwis cannot fly (overrides R01)."
+  - id: E08
+    subject: Kiwi
+    property: nocturnal
+    value: true
+    kind: default
+    priority: 3
+    description: "Kiwis are typically nocturnal."
+
+  # Contextual / Temporary Exceptions (C01-C04)
+  - id: C01
+    subject: InjuredWing
+    property: flies
+    value: false
+    kind: contextual_exception
+    priority: 10
+    description: "A bird with an injured wing temporarily cannot fly."
+  - id: C02
+    subject: Molting
+    property: flies
+    value: false
+    kind: contextual_exception
+    priority: 10
+    description: "A bird undergoing heavy molt temporarily cannot fly."
+  - id: C03
+    subject: Hatchling
+    property: flies
+    value: false
+    kind: contextual_exception
+    priority: 10
+    description: "A hatchling cannot fly yet."
+  - id: C04
+    subject: ClippedWings
+    property: flies
+    value: false
+    kind: contextual_exception
+    priority: 10
+    description: "A bird with clipped wings cannot fly."

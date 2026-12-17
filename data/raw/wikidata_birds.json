@@ -1,0 +1,1082 @@
+[
+  {
+    "qid": "Q5113",
+    "label": "Bird",
+    "taxon_name": "Aves",
+    "parent_label": "Animal",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25334",
+    "label": "Robin",
+    "taxon_name": "Erithacus rubecula",
+    "parent_label": "Songbird",
+    "category": "Songbird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q14683",
+    "label": "House Sparrow",
+    "taxon_name": "Passer domesticus",
+    "parent_label": "Songbird",
+    "category": "Songbird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25393",
+    "label": "Common Nightingale",
+    "taxon_name": "Luscinia megarhynchos",
+    "parent_label": "Songbird",
+    "category": "Songbird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q41181",
+    "label": "Golden Eagle",
+    "taxon_name": "Aquila chrysaetos",
+    "parent_label": "Raptor",
+    "category": "Raptor",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q30535",
+    "label": "Peregrine Falcon",
+    "taxon_name": "Falco peregrinus",
+    "parent_label": "Raptor",
+    "category": "Raptor",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25317",
+    "label": "Barn Owl",
+    "taxon_name": "Tyto alba",
+    "parent_label": "Owl",
+    "category": "Owl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25348",
+    "label": "Mallard",
+    "taxon_name": "Anas platyrhynchos",
+    "parent_label": "Waterfowl",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25402",
+    "label": "Mute Swan",
+    "taxon_name": "Cygnus olor",
+    "parent_label": "Waterfowl",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25882",
+    "label": "Greylag Goose",
+    "taxon_name": "Anser anser",
+    "parent_label": "Waterfowl",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q161829",
+    "label": "Emperor Penguin",
+    "taxon_name": "Aptenodytes forsteri",
+    "parent_label": "Penguin",
+    "category": "Penguin",
+    "typical_flies": false
+  },
+  {
+    "qid": "Q187958",
+    "label": "Adelie Penguin",
+    "taxon_name": "Pygoscelis adeliae",
+    "parent_label": "Penguin",
+    "category": "Penguin",
+    "typical_flies": false
+  },
+  {
+    "qid": "Q17592",
+    "label": "Common Ostrich",
+    "taxon_name": "Struthio camelus",
+    "parent_label": "Ostrich",
+    "category": "Ostrich",
+    "typical_flies": false
+  },
+  {
+    "qid": "Q25396",
+    "label": "Emu",
+    "taxon_name": "Dromaius novaehollandiae",
+    "parent_label": "Emu",
+    "category": "Emu",
+    "typical_flies": false
+  },
+  {
+    "qid": "Q667778",
+    "label": "Southern Brown Kiwi",
+    "taxon_name": "Apteryx australis",
+    "parent_label": "Kiwi",
+    "category": "Kiwi",
+    "typical_flies": false
+  },
+  {
+    "qid": "Q25450",
+    "label": "Northern Pintail",
+    "taxon_name": "Anas acuta",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133444102",
+    "label": "Anas adunca",
+    "taxon_name": "Anas adunca",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133443227",
+    "label": "Anas albeola",
+    "taxon_name": "Anas albeola",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q489883",
+    "label": "Andaman Teal",
+    "taxon_name": "Anas albogularis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q703790",
+    "label": "Anas americana",
+    "taxon_name": "Anas americana",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q56304759",
+    "label": "Anas amotape",
+    "taxon_name": "Anas amotape",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q524270",
+    "label": "Andean teal",
+    "taxon_name": "Anas andium",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055477",
+    "label": "Anas angustirostris",
+    "taxon_name": "Anas angustirostris",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980264",
+    "label": "Anas angustirrostris",
+    "taxon_name": "Anas angustirrostris",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133442420",
+    "label": "Anas anser",
+    "taxon_name": "Anas anser",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133444145",
+    "label": "Anas arborea",
+    "taxon_name": "Anas arborea",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980271",
+    "label": "Anas arcuata",
+    "taxon_name": "Anas arcuata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055478",
+    "label": "Anas atratus",
+    "taxon_name": "Anas atratus",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q262071",
+    "label": "Auckland Island Teal",
+    "taxon_name": "Anas aucklandica",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109578010",
+    "label": "Anas aurita",
+    "taxon_name": "Anas aurita",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133444087",
+    "label": "Anas autumnalis",
+    "taxon_name": "Anas autumnalis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q800212",
+    "label": "White-cheeked Pintail",
+    "taxon_name": "Anas bahamensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q127163064",
+    "label": "Anas basaltica",
+    "taxon_name": "Anas basaltica",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055479",
+    "label": "Anas bernicla",
+    "taxon_name": "Anas bernicla",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q290199",
+    "label": "Bernier's Teal",
+    "taxon_name": "Anas bernieri",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109563069",
+    "label": "Anas bicolor",
+    "taxon_name": "Anas bicolor",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055480",
+    "label": "Anas boschas",
+    "taxon_name": "Anas boschas",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055483",
+    "label": "Anas brasiliensis",
+    "taxon_name": "Anas brasiliensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133443306",
+    "label": "Anas bucephala",
+    "taxon_name": "Anas bucephala",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q27924978",
+    "label": "Anas caerulescens",
+    "taxon_name": "Anas caerulescens",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109563071",
+    "label": "Anas cana",
+    "taxon_name": "Anas cana",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133442465",
+    "label": "Anas canadensis",
+    "taxon_name": "Anas canadensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055484",
+    "label": "Anas canagica",
+    "taxon_name": "Anas canagica",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25267948",
+    "label": "Anas canagicus",
+    "taxon_name": "Anas canagicus",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q194317",
+    "label": "Cape Teal",
+    "taxon_name": "Anas capensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q704074",
+    "label": "Green-winged Teal",
+    "taxon_name": "Anas carolinensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q589750",
+    "label": "Chestnut Teal",
+    "taxon_name": "Anas castanea",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q21354400",
+    "label": "Anas cheuen",
+    "taxon_name": "Anas cheuen",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980277",
+    "label": "Anas chiloensis",
+    "taxon_name": "Anas chiloensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q510465",
+    "label": "Brown Teal",
+    "taxon_name": "Anas chlorotis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133444080",
+    "label": "Anas circia",
+    "taxon_name": "Anas circia",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055485",
+    "label": "Anas clangula",
+    "taxon_name": "Anas clangula",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25940",
+    "label": "Anas clypeata",
+    "taxon_name": "Anas clypeata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055486",
+    "label": "Anas coromandeliana",
+    "taxon_name": "Anas coromandeliana",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25700",
+    "label": "Eurasian Teal",
+    "taxon_name": "Anas crecca",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q16687416",
+    "label": "Anas creccoides",
+    "taxon_name": "Anas creccoides",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q167164",
+    "label": "Anas cyanoptera",
+    "taxon_name": "Anas cyanoptera",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980283",
+    "label": "Anas cyanopterus",
+    "taxon_name": "Anas cyanopterus",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q28107118",
+    "label": "Anas cygnoid",
+    "taxon_name": "Anas cygnoid",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q132158037",
+    "label": "Anas cygnus",
+    "taxon_name": "Anas cygnus",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q582967",
+    "label": "Mexican duck",
+    "taxon_name": "Anas diazi",
+    "parent_label": "Anas",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q504148",
+    "label": "Anas discors",
+    "taxon_name": "Anas discors",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q26804650",
+    "label": "Crozet pintail",
+    "taxon_name": "Anas drygalskii",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q937201",
+    "label": "Eaton's Pintail",
+    "taxon_name": "Anas eatoni",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980289",
+    "label": "Anas erthythrorhyncha",
+    "taxon_name": "Anas erthythrorhyncha",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109578011",
+    "label": "Anas erythropus",
+    "taxon_name": "Anas erythropus",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q387404",
+    "label": "Red-billed Teal",
+    "taxon_name": "Anas erythrorhyncha",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q46342827",
+    "label": "Anas fabalis",
+    "taxon_name": "Anas fabalis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q339781",
+    "label": "Anas falcata",
+    "taxon_name": "Anas falcata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055487",
+    "label": "Anas ferina",
+    "taxon_name": "Anas ferina",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055488",
+    "label": "Anas ferruginea",
+    "taxon_name": "Anas ferruginea",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q121328619",
+    "label": "Anas finschi",
+    "taxon_name": "Anas finschi",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q905257",
+    "label": "Yellow-billed Teal",
+    "taxon_name": "Anas flavirostris",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q330710",
+    "label": "Anas formosa",
+    "taxon_name": "Anas formosa",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980295",
+    "label": "Anas fretensis",
+    "taxon_name": "Anas fretensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055491",
+    "label": "Anas fuligula",
+    "taxon_name": "Anas fuligula",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q1002123",
+    "label": "Mottled Duck",
+    "taxon_name": "Anas fulvigula",
+    "parent_label": "Anas",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133442369",
+    "label": "Anas fusca",
+    "taxon_name": "Anas fusca",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q111679089",
+    "label": "Anas galericulata",
+    "taxon_name": "Anas galericulata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q107055492",
+    "label": "Anas gambensis",
+    "taxon_name": "Anas gambensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q598302",
+    "label": "Yellow-billed Pintail",
+    "taxon_name": "Anas georgica",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q281978",
+    "label": "Sunda Teal",
+    "taxon_name": "Anas gibberifrons",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q106446925",
+    "label": "Anas glacialis",
+    "taxon_name": "Anas glacialis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133444031",
+    "label": "Anas glaucion",
+    "taxon_name": "Anas glaucion",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q783125",
+    "label": "grey teal",
+    "taxon_name": "Anas gracilis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133444067",
+    "label": "Anas histrionica",
+    "taxon_name": "Anas histrionica",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q937142",
+    "label": "Anas hottentota",
+    "taxon_name": "Anas hottentota",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109563072",
+    "label": "Anas hybrida",
+    "taxon_name": "Anas hybrida",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q106446928",
+    "label": "Anas hyemalis",
+    "taxon_name": "Anas hyemalis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q106446930",
+    "label": "Anas indicus",
+    "taxon_name": "Anas indicus",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q126907152",
+    "label": "Anas isarensis",
+    "taxon_name": "Anas isarensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109557001",
+    "label": "Anas islandica",
+    "taxon_name": "Anas islandica",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980302",
+    "label": "Anas javanica",
+    "taxon_name": "Anas javanica",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q126655372",
+    "label": "Anas kurochkini",
+    "taxon_name": "Anas kurochkini",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q247745",
+    "label": "Laysan Duck",
+    "taxon_name": "Anas laysanensis",
+    "parent_label": "Anas",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109563074",
+    "label": "Anas lobata",
+    "taxon_name": "Anas lobata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q126920805",
+    "label": "Anas luederitzensis",
+    "taxon_name": "Anas luederitzensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q654901",
+    "label": "Philippine Duck",
+    "taxon_name": "Anas luzonica",
+    "parent_label": "Anas",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q126707806",
+    "label": "Anas macroptera",
+    "taxon_name": "Anas macroptera",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q478678",
+    "label": "Anas marecula",
+    "taxon_name": "Anas marecula",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q106446934",
+    "label": "Anas marila",
+    "taxon_name": "Anas marila",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980308",
+    "label": "Anas maxima",
+    "taxon_name": "Anas maxima",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q917490",
+    "label": "Meller's Duck",
+    "taxon_name": "Anas melleri",
+    "parent_label": "Anas",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109578012",
+    "label": "Anas membranacea",
+    "taxon_name": "Anas membranacea",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133444073",
+    "label": "Anas minuta",
+    "taxon_name": "Anas minuta",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133443139",
+    "label": "Anas mollissima",
+    "taxon_name": "Anas mollissima",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133443178",
+    "label": "Anas moschata",
+    "taxon_name": "Anas moschata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q857827",
+    "label": "Campbell Teal",
+    "taxon_name": "Anas nesiotis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109578013",
+    "label": "Anas nigra",
+    "taxon_name": "Anas nigra",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980316",
+    "label": "Anas novaeseelandiae",
+    "taxon_name": "Anas novaeseelandiae",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q903669",
+    "label": "Mariana Mallard",
+    "taxon_name": "Anas oustaleti",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q16748813",
+    "label": "Bermuda Flightless Duck",
+    "taxon_name": "Anas pachyscelus",
+    "parent_label": "Anas",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q26459",
+    "label": "Anas penelope",
+    "taxon_name": "Anas penelope",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133443362",
+    "label": "Anas perspicillata",
+    "taxon_name": "Anas perspicillata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40980322",
+    "label": "Anas picta",
+    "taxon_name": "Anas picta",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q118090",
+    "label": "Anas platalea",
+    "taxon_name": "Anas platalea",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25348",
+    "label": "mallard",
+    "taxon_name": "Anas platyrhynchos",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q40651327",
+    "label": "Anas poecilorhynca",
+    "taxon_name": "Anas poecilorhynca",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q839542",
+    "label": "Indian Spot-billed Duck",
+    "taxon_name": "Anas poecilorhyncha",
+    "parent_label": "Anas",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109578015",
+    "label": "Anas pteneres",
+    "taxon_name": "Anas pteneres",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q929503",
+    "label": "Anas puna",
+    "taxon_name": "Anas puna",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q25644",
+    "label": "Anas querquedula",
+    "taxon_name": "Anas querquedula",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q28125249",
+    "label": "Anas radjah",
+    "taxon_name": "Anas radjah",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q259701",
+    "label": "Anas rhynchotis",
+    "taxon_name": "Anas rhynchotis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q16687418",
+    "label": "Anas risgoviensis",
+    "taxon_name": "Anas risgoviensis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q126920715",
+    "label": "Anas robusta",
+    "taxon_name": "Anas robusta",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q845292",
+    "label": "American Black Duck",
+    "taxon_name": "Anas rubripes",
+    "parent_label": "Anas",
+    "category": "Waterfowl",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q139496128",
+    "label": "Anas rubripes x platyrhynchos",
+    "taxon_name": "Anas rubripes x platyrhynchos",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109578017",
+    "label": "Anas ruficollis",
+    "taxon_name": "Anas ruficollis",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109556949",
+    "label": "Anas rufina",
+    "taxon_name": "Anas rufina",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q133443341",
+    "label": "Anas rustica",
+    "taxon_name": "Anas rustica",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q126707793",
+    "label": "Anas sanctaehelenae",
+    "taxon_name": "Anas sanctaehelenae",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q97976150",
+    "label": "Anas schneideri",
+    "taxon_name": "Anas schneideri",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q27927271",
+    "label": "Anas scutulata",
+    "taxon_name": "Anas scutulata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  },
+  {
+    "qid": "Q109563076",
+    "label": "Anas semipalmata",
+    "taxon_name": "Anas semipalmata",
+    "parent_label": "Anas",
+    "category": "Bird",
+    "typical_flies": true
+  }
+]
