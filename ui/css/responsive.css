@@ -1,0 +1,185 @@
+@media (max-width: 980px) {
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+    }
+
+    [data-testid="stColumn"] {
+        flex: 1 1 100% !important;
+        min-width: 100% !important;
+    }
+
+    [data-testid="stColumn"]:has(.rail-head) {
+        position: static;
+        max-height: none;
+        margin-bottom: 12px;
+        overflow-y: visible;
+    }
+
+    .property-groups {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .block-container {
+        padding-right: 12px !important;
+        padding-left: 12px !important;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        margin-bottom: 20px;
+    }
+
+    .topbar__title {
+        font-size: clamp(1.25rem, 5.5vw, 1.5rem);
+    }
+
+    .verdict__title {
+        font-size: 2.3rem;
+    }
+
+    .verdict-meta {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .evidence-row {
+        grid-template-columns: 40px minmax(0, 1fr);
+        gap: 4px 12px;
+    }
+
+    .evidence-row__status {
+        grid-column: 2;
+        align-items: flex-start;
+    }
+
+    .revision__rule {
+        margin-left: 0;
+    }
+
+    .work-section__head {
+        display: block;
+    }
+
+    .work-section__head p {
+        margin-top: 6px !important;
+    }
+
+    .empty {
+        padding: 56px 4px 64px;
+    }
+}
+
+@media (min-width: 981px) {
+    html,
+    body {
+        height: 100%;
+    }
+
+    .stApp,
+    [data-testid="stAppViewContainer"],
+    [data-testid="stMain"] {
+        height: 100dvh;
+        overflow: hidden !important;
+    }
+
+    [data-testid="stMainBlockContainer"].block-container {
+        height: 100dvh;
+        max-height: 100dvh;
+        max-width: none !important;
+        padding: 0 !important;
+    }
+
+    [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] {
+        display: flex;
+        flex-direction: column;
+        height: 100dvh;
+        min-height: 0;
+        gap: 0 !important;
+    }
+
+    [data-testid="stElementContainer"]:has(> .topbar),
+    [data-testid="stElementContainer"]:has(> [data-testid="stHtml"] > .topbar) {
+        flex: 0 0 auto;
+    }
+
+    .topbar {
+        height: auto;
+        min-height: 56px;
+        margin: 0 !important;
+        padding: 8px 18px;
+        background: var(--bg);
+    }
+
+    [data-testid="stLayoutWrapper"]:has(.rail-head) {
+        flex: 1 1 auto;
+        min-height: 0;
+    }
+
+    [data-testid="stHorizontalBlock"]:has(.rail-head) {
+        align-items: stretch;
+        flex-wrap: nowrap !important;
+        column-gap: 16px !important;
+        min-height: 0;
+    }
+
+    [data-testid="stColumn"] {
+        min-height: 0;
+    }
+
+    [data-testid="stColumn"]:has(.rail-head) {
+        flex: 0 0 340px !important;
+        width: 340px;
+        min-width: 0 !important;
+        max-width: none;
+        height: 100%;
+        max-height: none;
+        overflow-y: auto;
+        position: static;
+        align-self: stretch;
+        border-radius: 0;
+    }
+
+    [data-testid="stColumn"]:has(.rail-head) + [data-testid="stColumn"] {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        height: 100%;
+        padding: 24px clamp(24px, 3vw, 48px);
+        overflow: hidden;
+    }
+
+    [data-testid="stColumn"]:has(.rail-head) + [data-testid="stColumn"] > [data-testid="stVerticalBlock"] {
+        height: 100%;
+        min-height: 0;
+    }
+
+    [data-testid="stTabs"] {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        min-height: 0;
+    }
+
+    [data-testid="stTabs"] > div {
+        flex: 1 1 auto;
+        min-height: 0;
+    }
+
+    [data-testid="stTabs"] [role="tabpanel"] {
+        height: 100%;
+        min-height: 0;
+        padding-right: 12px;
+        overflow-y: auto;
+        scrollbar-gutter: stable;
+    }
+
+    [data-testid="stTabs"] [role="tabpanel"] > div,
+    [data-testid="stTabs"] [role="tabpanel"] [data-testid="stVerticalBlock"] {
+        min-height: 0;
+    }
+}

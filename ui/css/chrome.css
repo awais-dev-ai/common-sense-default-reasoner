@@ -1,0 +1,160 @@
+/* Shared data panels */
+.work-panel {
+    min-width: 0;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--panel);
+    padding: 14px 16px;
+}
+
+/* Top bar */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 56px;
+    margin-bottom: 28px;
+    padding: 8px 18px;
+    border-bottom: 1px solid var(--line);
+}
+
+.topbar__title {
+    flex: 1 1 auto;
+    min-width: 0;
+    color: var(--text);
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 1.5vw, 1.65rem);
+    line-height: 1.25;
+    overflow-wrap: break-word;
+}
+
+/* Guide */
+.guide__intro {
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.55;
+    margin-bottom: 10px !important;
+}
+
+.guide__cases {
+    display: grid;
+    gap: 8px;
+    margin: 12px 0 0;
+    list-style: none;
+}
+
+.guide__cases.work-panel {
+    padding: 14px 16px;
+}
+
+.guide__cases li {
+    color: var(--muted);
+    font-size: 0.76rem;
+    line-height: 1.45;
+}
+
+.guide__cases strong {
+    display: block;
+    color: var(--text);
+    font-weight: 500;
+}
+
+/* Rail */
+[data-testid="stColumn"]:has(.rail-head) {
+    align-self: flex-start;
+    padding: 18px;
+    border-radius: var(--radius);
+    background: var(--panel);
+}
+
+.rail-label {
+    margin: 0 0 12px !important;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
+[data-testid="stColumn"]:has(.rail-head) .stButton {
+    margin-bottom: 6px;
+}
+
+[data-testid="stColumn"]:has(.rail-head) .stButton button {
+    min-height: 40px;
+    padding-left: 14px;
+    border-color: transparent;
+    background: transparent;
+    color: var(--text);
+    text-align: left;
+}
+
+[data-testid="stColumn"]:has(.rail-head) .stButton button:hover {
+    border-color: var(--line);
+    background: var(--panel-raised);
+}
+
+[data-testid="stColumn"]:has(.rail-head) .stButton button[kind="primary"],
+[data-testid="stColumn"]:has(.rail-head) .stButton button[data-testid="stBaseButton-primary"] {
+    border-color: var(--line);
+    background: var(--panel-raised);
+    color: var(--text);
+    box-shadow: inset 3px 0 0 var(--accent);
+}
+
+[data-testid="stColumn"]:has(.rail-head) .stButton button[kind="primary"]:hover,
+[data-testid="stColumn"]:has(.rail-head) .stButton button[data-testid="stBaseButton-primary"]:hover {
+    border-color: var(--accent);
+    background: var(--panel-raised);
+    color: var(--text);
+}
+
+[data-testid="stColumn"]:has(.rail-head) div[data-testid="stExpander"] {
+    margin-top: 18px;
+}
+
+/* Workbench sections */
+.work-section {
+    padding: 26px 0 4px;
+    border-top: 1px solid var(--line);
+}
+
+.work-section__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 20px;
+    margin-bottom: 18px;
+}
+
+.work-section__head h2 {
+    font-family: var(--font-sans);
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+.work-section__head p {
+    max-width: 62ch;
+    color: var(--muted);
+    font-size: 0.76rem;
+    line-height: 1.5;
+}
+
+/* Empty state */
+.empty {
+    padding: 76px 8px 84px;
+}
+
+.empty h2 {
+    font-family: var(--font-display);
+    font-size: 2.1rem;
+    line-height: 1.1;
+}
+
+.empty p {
+    max-width: 44ch;
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}

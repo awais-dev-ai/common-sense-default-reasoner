@@ -1,0 +1,17 @@
+<section class="work-section">
+  <div class="work-section__head">
+    <h2>Rule base & model</h2>
+    <p>The ${rule_count} rules, Markov transitions, and dataset behind this demo.</p>
+  </div>
+
+  <div class="stats-grid">${stats}</div>
+
+  <h3 class="subsection-title">Commonsense rules (${rule_count})</h3>
+  <div class="table-wrap">${rules_table}</div>
+
+  <h3 class="subsection-title">Markov transition matrix</h3>
+  <p class="provenance">Taxonomic flightlessness is absorbing; temporary flightlessness can recover.</p>
+  <div class="table-wrap">${markov_table}</div>
+
+  <p class="provenance">Bird taxonomy from a <a href="https://query.wikidata.org/" target="_blank" rel="noopener">Wikidata snapshot</a> of ${species_count} species.</p>
+</section>

@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap");
+
+:root {
+    --bg: #0c1216;
+    --panel: #121b21;
+    --panel-raised: #17242c;
+    --line: #26343d;
+    --text: #e7edf0;
+    --muted: #93a6b0;
+    --accent: #d9a441;
+    --yes: #7fc8a6;
+    --no: #dc887f;
+    --info: #8ab4d8;
+    --radius: 10px;
+    --font-display: "Instrument Serif", Georgia, serif;
+    --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+    --font-mono: "IBM Plex Mono", Consolas, "Liberation Mono", monospace;
+    --focus: 0 0 0 3px rgba(217, 164, 65, 0.28);
+}
