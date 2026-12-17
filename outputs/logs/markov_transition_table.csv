@@ -1,0 +1,6 @@
+,Unknown,Assumed_Flying,Confirmed_Flying,Taxonomic_Flightless,Temporarily_Flightless
+Unknown,0.05,0.7,0.05,0.12,0.08
+Assumed_Flying,0.0,0.15,0.65,0.12,0.08
+Confirmed_Flying,0.0,0.0,0.9,0.0,0.1
+Taxonomic_Flightless,0.0,0.0,0.0,1.0,0.0
+Temporarily_Flightless,0.0,0.1,0.6,0.0,0.3

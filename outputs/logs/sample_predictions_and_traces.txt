@@ -1,0 +1,32 @@
+Knowledge Base Rules Loaded: 24
+Wikidata Bird Records Loaded: 134
+
+=== SAMPLE PREDICTIONS ===
+| Entity         | Taxon   | Conditions   | Can Fly?   | Justification                                    |
+|----------------|---------|--------------|------------|--------------------------------------------------|
+| Robin_1        | Robin   | -            | True       | R01 (Bird => flies=True)                         |
+| Eagle_1        | Eagle   | -            | True       | R01 (Bird => flies=True)                         |
+| Owl_1          | Owl     | -            | True       | R01 (Bird => flies=True)                         |
+| Tweety_Penguin | Penguin | -            | False      | E02 (Penguin => flies=False) overrides [R01]     |
+| Ozzie_Ostrich  | Ostrich | -            | False      | E04 (Ostrich => flies=False) overrides [R01]     |
+| Kiwi_1         | Kiwi    | -            | False      | E07 (Kiwi => flies=False) overrides [R01]        |
+| Sky_Injured    | Robin   | InjuredWing  | False      | C01 (InjuredWing => flies=False) overrides [R01] |
+| Pip_Molting    | Eagle   | Molting      | False      | C02 (Molting => flies=False) overrides [R01]     |
+
+=== BELIEF REVISION & EXCEPTION TRACES ===
+|   Step | Fact                        | Prev   | New   | Status   | Rule   | Overridden   |
+|--------|-----------------------------|--------|-------|----------|--------|--------------|
+|      1 | is_a(Tweety, Bird)          |        | True  | INITIAL  | R01    | -            |
+|      2 | is_a(Tweety, Penguin)       | True   | False | REVISED  | E02    | R01          |
+|      1 | is_a(Sky, Robin)            |        | True  | INITIAL  | R01    | -            |
+|      2 | condition(Sky, InjuredWing) | True   | False | REVISED  | C01    | R01          |
+|      3 | recovered(Sky, InjuredWing) | False  | True  | REVISED  | R01    | -            |
+
+=== MARKOV TRANSITION MATRIX ===
+|                        |   Unknown |   Assumed_Flying |   Confirmed_Flying |   Taxonomic_Flightless |   Temporarily_Flightless |
+|------------------------|-----------|------------------|--------------------|------------------------|--------------------------|
+| Unknown                |      0.05 |             0.70 |               0.05 |                   0.12 |                     0.08 |
+| Assumed_Flying         |      0.00 |             0.15 |               0.65 |                   0.12 |                     0.08 |
+| Confirmed_Flying       |      0.00 |             0.00 |               0.90 |                   0.00 |                     0.10 |
+| Taxonomic_Flightless   |      0.00 |             0.00 |               0.00 |                   1.00 |                     0.00 |
+| Temporarily_Flightless |      0.00 |             0.10 |               0.60 |                   0.00 |                     0.30 |
