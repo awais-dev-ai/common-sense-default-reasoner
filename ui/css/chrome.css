@@ -81,14 +81,14 @@
 [data-testid="stColumn"]:has(.rail-head) .stButton button {
     min-height: 40px;
     padding-left: 14px;
-    border-color: transparent;
-    background: transparent;
+    border: 1px solid var(--line);
+    background: var(--panel-raised);
     color: var(--text);
     text-align: left;
 }
 
 [data-testid="stColumn"]:has(.rail-head) .stButton button:hover {
-    border-color: var(--line);
+    border-color: var(--accent);
     background: var(--panel-raised);
 }
 
@@ -109,6 +109,26 @@
 
 [data-testid="stColumn"]:has(.rail-head) div[data-testid="stExpander"] {
     margin-top: 18px;
+}
+
+[data-testid="stColumn"]:has(.rail-head) div[data-testid="stExpander"] .stButton button {
+    justify-content: center;
+    padding-left: 14px;
+    border: 1px solid var(--line);
+    background: var(--panel-raised);
+    text-align: center;
+}
+
+[data-testid="stColumn"]:has(.rail-head) div[data-testid="stExpander"] .stButton button:hover {
+    border-color: var(--accent);
+    background: var(--panel-raised);
+}
+
+[data-testid="stColumn"]:has(.rail-head) div[data-testid="stExpander"] .stButton button:disabled {
+    border-color: var(--line);
+    background: var(--panel-raised);
+    color: var(--muted);
+    opacity: 0.45;
 }
 
 /* Workbench sections */

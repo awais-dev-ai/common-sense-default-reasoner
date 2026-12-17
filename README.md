@@ -26,7 +26,7 @@ A non-monotonic commonsense reasoning system built in Python. It models bird tax
 | Case | What to look for |
 |---|---|
 | **Tweety / Penguin** | Bird default says *flies*; Penguin exception E02 overrides it to *false* and records R01 as overridden. |
-| **Sky / Injured wing** | Injury blocks flight, then recovery restores the original default. |
+| **Sky / Injured wing → recovery** | Injury blocks flight, then recovery restores the original default. |
 | **Pip / Molting** | A temporary condition defeats the default without changing the taxon. |
 
 ## What It Does

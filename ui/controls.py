@@ -30,12 +30,23 @@ def init_session(knowledge_base: KnowledgeBase) -> None:
 def _load_preset(knowledge_base: KnowledgeBase, label: str) -> None:
     """Load a case and refresh the controls."""
     entity, facts = PRESETS[label]
-    st.session_state.engine = _make_engine(knowledge_base, entity, facts)
+    engine = _make_engine(knowledge_base, entity, facts)
+    st.session_state.engine = engine
     st.session_state.active_preset = label
     st.session_state.entity_input = entity
     final_taxon = next((value for kind, value in reversed(facts) if kind == "taxon"), None)
     if final_taxon:
         st.session_state.taxon_input = final_taxon
+    final_condition = next(
+        (
+            value
+            for kind, value in reversed(facts)
+            if kind == "add_condition" and value in engine.conditions
+        ),
+        None,
+    )
+    if final_condition:
+        st.session_state.condition_input = final_condition
     st.rerun()
 
 

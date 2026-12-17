@@ -61,7 +61,7 @@ def test_inactive_remove_condition_is_disabled_in_ui() -> None:
     assert not app.exception
 
 
-def test_confirmed_flying_state_can_be_selected() -> None:
+def test_preset_sync_and_confirmed_flying_state_selection() -> None:
     app = _run_app()
     app.button(key="preset::Tweety / Penguin").click()
     app.run()
@@ -77,6 +77,20 @@ def test_confirmed_flying_state_can_be_selected() -> None:
 
     rendered = _html(app)
     assert _current_markov_state(rendered) == "Confirmed Flying"
+
+    app.button(key="preset::Pip / Molting").click()
+    app.run()
+
+    assert app.selectbox(key="condition_input").value == "Molting"
+    assert app.selectbox(key="taxon_input").value == "Eagle"
+
+    sky_button = next(button for button in app.button if button.label.startswith("Sky"))
+    sky_button.click()
+    app.run()
+
+    rendered = _html(app)
+    assert "Sky can fly" in rendered
+    assert "recovered(Sky, InjuredWing)" in rendered
     assert not app.exception
 
 

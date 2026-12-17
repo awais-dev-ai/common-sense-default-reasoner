@@ -27,7 +27,7 @@ DEFAULT_PRESET = "Tweety / Penguin"
 
 PRESETS: dict[str, tuple[str, list[tuple[str, str]]]] = {
     "Tweety / Penguin": ("Tweety", [("taxon", "Bird"), ("taxon", "Penguin")]),
-    "Sky / Injured wing": (
+    "Sky / Injured wing → recovery": (
         "Sky",
         [
             ("taxon", "Robin"),
@@ -41,7 +41,7 @@ PRESETS: dict[str, tuple[str, list[tuple[str, str]]]] = {
 
 CASE_GUIDE = {
     "Tweety / Penguin": "Default flight, then a penguin exception revises it.",
-    "Sky / Injured wing": "A temporary injury blocks flight, then recovery restores it.",
+    "Sky / Injured wing → recovery": "A temporary injury blocks flight, then recovery restores it.",
     "Ozzie / Ostrich": "A flightless taxon overrides the general default.",
     "Pip / Molting": "Molting temporarily overrides flight for an eagle.",
 }
